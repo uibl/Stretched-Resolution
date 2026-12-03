@@ -426,7 +426,7 @@ public static class Nv
 }
 '@
 
-# background watcher: switches resolution when a game starts, restores it when the game closes/IT WILL GO ABCK TO NORMAL IF GAME DIDNT LUNCH FOR LONG
+# background watcher: switches resolution when a game starts, restores it when the game closes
 $WatcherPs = @'
 $Dir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Log = Join-Path $Dir "watcher.log"
